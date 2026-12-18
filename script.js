@@ -42,14 +42,14 @@ t4_date:"IN PROGRESS",t4_type:"UNIVERSITY STUDIES",t4_title:"Year 1 Artificial I
 t5_date:"GOAL",t5_type:"MASTER'S ABROAD",t5_title:"Master's in AI and data abroad",t5_desc:"Pursue a Master's in AI and data abroad with a fully funded scholarship (Europe, Asia or South Africa).",
 contact_kicker:"06 · CONTACT",contact_title:"Let's build what comes next, together.",
 contact_copy:"Do you have a project, a training opportunity, an internship, or simply an idea to discuss around data and AI? Write to me — I reply with pleasure.",
-link_cv:"My CV ↗",footer_role:"First-year Bachelor's student in Artificial Intelligence at IFRI (UAC) — Future data scientist",footer_motto:"Turning data into useful solutions.",back_top:"Back to top ↑"
+link_cv:"My CV ↗",footer_role:"First-year Bachelor's student in Artificial Intelligence at IFRI (UAC) — Future data scientist",footer_motto:"Turning data into useful solutions.",back_top:"Back to top ↑",ioai_caption:"IOAI 2025, competition hall, Beijing",gci_caption:"GCI World 2026, The Silent Disengagement project, report submitted, certificate pending",ioai_alt:"IOAI 2025, competition hall, Beijing",gci_alt:"First slide of The Silent Disengagement project, GCI World 2026",kaggle_python_alt:"Kaggle Learn Python certificate of Don-Précieux Missimahu KOUSSEDOH",kaggle_intro_alt:"Kaggle Learn Intro to Programming certificate of Don-Précieux Missimahu KOUSSEDOH"
 };
 const META={fr:{title:"Don-Précieux Missimahu KOUSSEDOH — Étudiant IA & Futur Data Scientist",desc:"Portfolio de Don-Précieux Missimahu KOUSSEDOH, étudiant en Licence 1 Intelligence Artificielle à l'IFRI (UAC), futur data scientist. Projet GCI World 2026 Université de Tokyo / JICA, certificats Kaggle Python."},en:{title:"Don-Précieux Missimahu KOUSSEDOH — AI Student & Future Data Scientist",desc:"Portfolio of Don-Précieux Missimahu KOUSSEDOH, first-year Artificial Intelligence student at IFRI (UAC), future data scientist. GCI World 2026 project, University of Tokyo / JICA, Kaggle Python certificates."}};
-const nodes=[...document.querySelectorAll('[data-i18n]')];
+const nodes=[...document.querySelectorAll('[data-i18n]')];const altNodes=[...document.querySelectorAll('[data-i18n-alt]')];const FR_ALT={};altNodes.forEach(n=>{FR_ALT[n.dataset.i18nAlt]=n.alt});
 const FR={};nodes.forEach(n=>{FR[n.dataset.i18n]=n.innerHTML});
 function setLang(lang){
   const dict=lang==='en'?EN:FR;
-  nodes.forEach(n=>{const v=dict[n.dataset.i18n];if(v!==undefined)n.innerHTML=v});
+  nodes.forEach(n=>{const v=dict[n.dataset.i18n];if(v!==undefined)n.innerHTML=v});altNodes.forEach(n=>{const v=dict[n.dataset.i18nAlt];n.alt=(lang==='en'&&v!==undefined)?v:(FR_ALT[n.dataset.i18nAlt]||n.alt)});
   document.documentElement.lang=lang;
   document.title=META[lang].title;
   const m=document.querySelector('meta[name="description"]');if(m)m.setAttribute('content',META[lang].desc);
