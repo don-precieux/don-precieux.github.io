@@ -5,7 +5,7 @@ hero_eyebrow:"● ARTIFICIAL INTELLIGENCE · DATA SCIENCE · BENIN",
 hero_role:"First-year Bachelor's student in Artificial Intelligence at IFRI (UAC) — Future data scientist",
 hero_motto:"Turning data into useful solutions.",
 hero_copy:"I am building, step by step, a profile in data science and artificial intelligence, through concrete projects, constant curiosity and a clear ambition: to learn, create and make an impact.",
-btn_projects:"View my projects ↓",btn_cv:"My CV ↗",
+btn_projects:"View my projects ↓",btn_cv:"My CV ↗",btn_cv_pdf:"Download my CV (PDF) ↓",
 stat1_v:"100,000",stat1_l:"telecom customers analysed",stat2_v:"AUC 0.692",stat2_l:"HistGradientBoosting model",stat3_v:"2 certificates",stat3_l:"Kaggle Learn · Sept. 2026",stat4_v:"GCI World 2026",stat4_l:"completed · Tokyo / JICA",
 portrait_caption:"Year 1 Artificial Intelligence · IFRI (UAC)",
 about_kicker:"01 · ABOUT ME",about_title:"An ambition built through practice.",
@@ -55,6 +55,7 @@ function setLang(lang){
   const m=document.querySelector('meta[name="description"]');if(m)m.setAttribute('content',META[lang].desc);
   document.querySelectorAll('.lang-btn').forEach(b=>{const on=b.dataset.lang===lang;b.classList.toggle('is-active',on);b.setAttribute('aria-pressed',String(on))});
   document.querySelectorAll('a[href^="cv.html"]').forEach(a=>{a.setAttribute('href',lang==='en'?'cv.html?lang=en':'cv.html')});
+  const cvPdf=document.getElementById('cv-pdf');if(cvPdf)cvPdf.setAttribute('href',lang==='en'?'CV-Don-Precieux-KOUSSEDOH-EN.pdf':'CV-Don-Precieux-KOUSSEDOH-FR.pdf');
   try{localStorage.setItem('portfolio-lang',lang)}catch(e){}
   const url=new URL(location.href);if(lang==='en')url.searchParams.set('lang','en');else url.searchParams.delete('lang');history.replaceState(null,'',url);
 }
