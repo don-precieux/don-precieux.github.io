@@ -138,3 +138,15 @@ p{margin:0 0 1em}
 @media (max-width:960px){.hero-inner{grid-template-columns:1fr}.hero-portrait{max-width:340px}.about-layout{grid-template-columns:1fr}.project-card{grid-template-columns:1fr}.project-visual{min-height:210px}}
 @media (max-width:860px){.site-header{grid-template-columns:1fr auto}.menu-toggle{display:flex}.navigation{grid-column:1/-1;grid-row:2;display:none;flex-direction:column;align-items:stretch;gap:4px;padding:12px 0 6px;border-top:1px solid var(--line);white-space:normal}.navigation.open{display:flex}.navigation a{padding:11px 8px;border-radius:10px}.navigation a:hover{background:#eef3fa}.header-actions{grid-column:2}}
 @media (max-width:640px){.hero-inner,.section>*{width:calc(100% - 32px)}.hero-stats{grid-template-columns:repeat(2,1fr)}.wordmark-name{display:none}.hero-actions .button{flex:1 1 calc(50% - 6px);justify-content:center;text-align:center}.contact-actions .button{flex:1 1 100%;justify-content:center;text-align:center}.timeline::before{left:7px}.timeline li{grid-template-columns:1fr;gap:10px;padding-left:34px}.timeline li::after{left:0}.timeline-date{text-align:left}.certificate-body{padding:20px}.project-body{padding:24px 20px}.site-footer{flex-direction:column;align-items:flex-start}}
+
+/* Cartes et boutons qui bougent et s'agrandissent au passage du curseur */
+.button,.skill-card,.project-card,.certificate-card,.qualities article,.hero-stats li,.text-link,.lang-btn{transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s ease,background .25s ease,color .25s ease}
+@media (hover:hover) and (pointer:fine){
+.button:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 16px 34px -12px rgba(7,20,38,.45)}
+.skill-card:hover,.certificate-card:hover,.qualities article:hover{transform:translateY(-6px) scale(1.025);box-shadow:var(--shadow)}
+.project-card:hover{transform:translateY(-6px) scale(1.012);box-shadow:var(--shadow)}
+.hero-stats li:hover{transform:translateY(-4px) scale(1.05)}
+.text-link:hover{transform:translateX(3px)}
+.lang-btn:hover{transform:scale(1.08)}
+}
+@media (prefers-reduced-motion:reduce){.button:hover,.skill-card:hover,.project-card:hover,.certificate-card:hover,.qualities article:hover,.hero-stats li:hover,.text-link:hover,.lang-btn:hover{transform:none}}
