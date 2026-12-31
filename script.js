@@ -47,7 +47,7 @@ p5_big_l:"Merchant assistant",p5_meta:"05 / 06 · ARTIFICIAL INTELLIGENCE · WHA
 p5_title:"WhatsApp assistant for merchants, with real Gemini AI",
 p5_desc:"An assistant that helps merchants track their sales: the merchant writes in simple French, and the Gemini AI connected to the project turns the sentence into structured data for the dashboard. This is my practical proof that I work in artificial intelligence, not only in theory.",
 p5_a:"Real Gemini AI connected to the project",p5_b:"Simple French sentence → structured data",p5_c:"Designed for merchants in French-speaking Africa",p5_tag:"Artificial intelligence",p5_link:"View the assistant ↗",
-p6_chip:"Launch price",p6_meta:"06 / 06 · WEBSITES FOR BUSINESSES · DON-PRÉCIEUX DIGITAL",
+p6_chip:"Launch price",p6_meta:"06 / 06 · WEBSITES FOR BUSINESSES · DONNOVAX",
 p6_title:"Websites for businesses — DonNovaX",
 p6_desc:"I build websites for businesses in French-speaking Africa: products, prices, opening hours and a WhatsApp button to order. Launch price: 50,000 FCFA, half before, half on delivery, mockup first and you approve before publishing.",
 p6_a:"All businesses: shop, restaurant, salon, bakery, services",p6_b:"50,000 FCFA, half before, half on delivery",p6_c:"Example mockup: Maison Soleil bakery",p6_tag:"Websites",p6_tag2:"French-speaking Africa",p6_link1:"View DonNovaX ↗",p6_link2:"View the Maison Soleil mockup ↗",
