@@ -286,3 +286,20 @@ body{background:radial-gradient(2px 2px at 8% 12%,#fff 50%,transparent 51%),radi
 main,.site-footer{position:relative;z-index:1}
 .site-header{z-index:50}
 @media (prefers-reduced-motion:reduce){#constellation{display:none}}
+
+/* 2026-12-31 — correction couches : tout le fond animé DERRIÈRE les textes */
+.cosmos,#constellation,.watermark-name{position:fixed;inset:0;z-index:0!important;pointer-events:none!important}
+.cosmos{opacity:.45}
+.cosmos span{opacity:.28!important;text-shadow:0 0 10px rgba(255,122,26,.35)!important;filter:none!important}
+.cosmos span:nth-child(1),.cosmos span:nth-child(22){opacity:.4!important;filter:none!important}
+.cosmos .hole{opacity:.4!important;filter:none!important}
+#constellation{opacity:.5}
+.watermark-name span{color:rgba(255,179,122,.045)!important;text-shadow:none!important}
+.watermark-name span:nth-child(2){color:rgba(201,211,255,.04)!important}
+.watermark-name span:nth-child(3){color:rgba(255,95,87,.035)!important}
+.watermark-name span:nth-child(4){color:rgba(255,196,107,.04)!important}
+main,.site-footer{position:relative;z-index:2}
+.site-header{position:sticky;z-index:50}
+.section,.hero{position:relative;z-index:2}
+.project-card,.certificate-card,.skill-card,.live-card,.timeline-body,.contact-panel{background-color:rgba(8,12,28,.92)}
+@media (max-width:760px){.cosmos{opacity:.35}#constellation{opacity:.4}}
