@@ -275,3 +275,14 @@ body{background:radial-gradient(2px 2px at 8% 12%,#fff 50%,transparent 51%),radi
 .cosmos span:nth-child(1),.cosmos span:nth-child(22){color:#ff9a3d;filter:drop-shadow(0 0 26px rgba(255,122,26,.95))}
 .cosmos .hole{background:radial-gradient(circle,#000 0 34%,#ff7a1a 42%,rgba(255,95,87,.3) 58%,transparent 72%);filter:drop-shadow(0 0 24px rgba(255,95,40,.85))}
 @media (max-width:860px){.navigation{border-top-color:var(--line)}.navigation a:hover{background:rgba(255,122,26,.14)}}
+
+/* 2026-12-31 — fond vivant : constellations interactives, comètes, filigrane */
+#constellation{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.85}
+.watermark-name{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;display:flex;flex-direction:column;justify-content:space-around;transform:rotate(-8deg) scale(1.15)}
+.watermark-name span{display:block;font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;letter-spacing:.04em;white-space:nowrap;color:rgba(255,179,122,.07);font-size:clamp(54px,9vw,128px);line-height:1.15;text-shadow:0 0 34px rgba(255,122,26,.12)}
+.watermark-name span:nth-child(2){font-family:'Segoe Script','Brush Script MT',cursive;color:rgba(201,211,255,.06);margin-left:12vw}
+.watermark-name span:nth-child(3){font-family:Georgia,serif;color:rgba(255,95,87,.055);margin-left:-4vw}
+.watermark-name span:nth-child(4){font-family:'Segoe Script','Brush Script MT',cursive;color:rgba(255,196,107,.06);margin-left:20vw}
+main,.site-footer{position:relative;z-index:1}
+.site-header{z-index:50}
+@media (prefers-reduced-motion:reduce){#constellation{display:none}}

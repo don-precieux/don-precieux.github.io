@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css?v=20261231-1430" />
+<link rel="stylesheet" href="styles.css?v=20261231-1432" />
 <title>Don-Précieux Missimahu KOUSSEDOH — Étudiant IA & Futur Data Scientist</title>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Don-Précieux Missimahu KOUSSEDOH","url":"https://don-precieux.github.io/","email":"precieuxkoussedoh@gmail.com","jobTitle":"Étudiant en Licence 1 Intelligence Artificielle","affiliation":{"@type":"CollegeOrUniversity","name":"IFRI, Université d'Abomey-Calavi"},"sameAs":["https://github.com/don-precieux","https://www.linkedin.com/in/don-precieux-koussedoh"],"knowsAbout":["Python","pandas","scikit-learn","SQL","Data Science","Intelligence Artificielle"]}</script>
 <script src="script.js?v=20261231-1120" defer></script>
@@ -207,5 +207,43 @@
 <p class="footer-note"><span data-i18n="footer_motto">Transformer les données en solutions utiles.</span> · <span id="annee">2026</span></p>
 <a href="#accueil" data-i18n="back_top">Retour en haut ↑</a>
 </footer>
+<canvas id="constellation" aria-hidden="true"></canvas>
+<div class="watermark-name" aria-hidden="true"><span>don-précieux koussedoh</span><span>don-précieux</span><span>koussedoh</span><span>don-précieux koussedoh</span></div>
+<script>
+(function(){
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var c=document.getElementById('constellation'),x=c.getContext('2d'),W,H,pts=[],mouse={x:-9999,y:-9999},comets=[];
+function size(){W=c.width=innerWidth;H=c.height=innerHeight;var n=Math.min(110,Math.floor(W*H/16000));pts=[];for(var i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,r:Math.random()*1.8+.6,hue:Math.random()});}
+size();addEventListener('resize',size);
+addEventListener('pointermove',function(e){mouse.x=e.clientX;mouse.y=e.clientY;});
+addEventListener('pointerleave',function(){mouse.x=-9999;mouse.y=-9999;});
+function comet(){comets.push({x:Math.random()*W*.7+W*.2,y:-20,vx:-(3+Math.random()*3),vy:4+Math.random()*3,life:1});setTimeout(comet,2600+Math.random()*4200);}
+setTimeout(comet,900);
+function draw(){
+x.clearRect(0,0,W,H);
+for(var i=0;i<pts.length;i++){var p=pts[i];
+var dx=mouse.x-p.x,dy=mouse.y-p.y,d=Math.hypot(dx,dy);
+if(d<170&&d>1){p.x+=dx/d*.55;p.y+=dy/d*.55;}
+p.x+=p.vx;p.y+=p.vy;
+if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+p.x=Math.max(0,Math.min(W,p.x));p.y=Math.max(0,Math.min(H,p.y));
+}
+for(var i=0;i<pts.length;i++)for(var j=i+1;j<pts.length;j++){var a=pts[i],b=pts[j],dd=Math.hypot(a.x-b.x,a.y-b.y);
+if(dd<125){x.strokeStyle='rgba(255,154,61,'+(0.20*(1-dd/125))+')';x.lineWidth=1;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke();}}
+for(var i=0;i<pts.length;i++){var p=pts[i],dm=Math.hypot(mouse.x-p.x,mouse.y-p.y);
+if(dm<190){x.strokeStyle='rgba(255,196,107,'+(0.45*(1-dm/190))+')';x.beginPath();x.moveTo(p.x,p.y);x.lineTo(mouse.x,mouse.y);x.stroke();}
+x.fillStyle=p.hue>.75?'rgba(255,179,122,.95)':'rgba(219,226,255,.9)';
+x.shadowColor='rgba(255,122,26,.8)';x.shadowBlur=8;
+x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill();x.shadowBlur=0;}
+comets=comets.filter(function(m){return m.life>0&&m.y<H+60;});
+comets.forEach(function(m){m.x+=m.vx;m.y+=m.vy;m.life-=.008;
+var g=x.createLinearGradient(m.x,m.y,m.x-m.vx*16,m.y-m.vy*16);
+g.addColorStop(0,'rgba(255,220,180,'+(.9*m.life)+')');g.addColorStop(.35,'rgba(255,122,26,'+(.55*m.life)+')');g.addColorStop(1,'rgba(255,95,87,0)');
+x.strokeStyle=g;x.lineWidth=2.4;x.lineCap='round';x.beginPath();x.moveTo(m.x,m.y);x.lineTo(m.x-m.vx*16,m.y-m.vy*16);x.stroke();
+x.fillStyle='rgba(255,240,220,'+m.life+')';x.beginPath();x.arc(m.x,m.y,2.4,0,7);x.fill();});
+requestAnimationFrame(draw);}
+draw();
+})();
+</script>
 </body>
 </html>
