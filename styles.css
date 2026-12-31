@@ -223,3 +223,55 @@ main,.site-footer{position:relative;z-index:1}
 @media (prefers-reduced-motion:reduce){.cosmos span,.live-card{animation:none}.live-card:hover,.skill-card:hover,.project-card:hover,.certificate-card:hover,.qualities article:hover,.button:hover,.hero-stats li:hover{transform:none}}
 
 .wordmark-img{width:44px;height:44px;flex:0 0 44px;border-radius:50%;object-fit:cover;object-position:72% 50%;display:block;box-shadow:0 4px 14px rgba(255,122,26,.4)}
+
+/* 2026-12-31 — thème DonNovaX : trou noir orange/rouge, fond étoilé bleu nuit */
+:root{--navy:#0b0f22;--navy2:#17203f;--blue:#ff7a1a;--cyan:#ffb37a;--green:#ff9a3d;--ink:#edf0f8;--muted:#b9c4f2;--paper:#0b0f22;--line:rgba(201,211,255,.18);--shadow:0 24px 55px -18px rgba(255,95,40,.35)}
+body{background:radial-gradient(2px 2px at 8% 12%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 24% 42%,#c9d3ff 50%,transparent 51%),radial-gradient(3px 3px at 62% 8%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 84% 28%,#ffb37a 50%,transparent 51%),radial-gradient(2px 2px at 42% 72%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 92% 66%,#c9d3ff 50%,transparent 51%),radial-gradient(900px 520px at 88% -8%,rgba(255,95,40,.34),transparent 62%),radial-gradient(760px 480px at -12% 34%,rgba(36,64,184,.4),transparent 62%),linear-gradient(165deg,#05060f 0%,#0b0f22 46%,#17203f 100%);background-attachment:fixed;color:var(--ink)}
+::selection{background:#ff7a1a;color:#160a02}
+.site-header{background:rgba(11,15,34,.88);border-bottom:1px solid rgba(255,154,61,.28);box-shadow:0 14px 36px -20px rgba(255,95,40,.55)}
+.wordmark-name{color:#fff}.navigation{color:#dbe2ff}.navigation a:hover,.navigation .nav-contact{color:#ff9a3d}
+.lang-toggle{background:rgba(201,211,255,.14)}.lang-btn{color:#b9c4f2}.lang-btn.is-active{background:linear-gradient(90deg,#ff5f28,#ff9a3d);color:#1a0b02;box-shadow:0 6px 18px rgba(255,122,26,.45)}
+.menu-toggle{background:rgba(23,32,63,.9);border-color:var(--line)}.menu-toggle span{background:#ffb37a}
+.hero{background:radial-gradient(2px 2px at 12% 22%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 32% 12%,#c9d3ff 50%,transparent 51%),radial-gradient(3px 3px at 58% 18%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 76% 30%,#ffb37a 50%,transparent 51%),radial-gradient(2px 2px at 88% 14%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 22% 68%,#c9d3ff 50%,transparent 51%),radial-gradient(3px 3px at 68% 78%,#fff 50%,transparent 51%),radial-gradient(900px 520px at 86% -10%,rgba(255,95,40,.5),transparent 62%),radial-gradient(700px 460px at -10% 112%,rgba(36,64,184,.5),transparent 62%),linear-gradient(150deg,#05060f 0%,#0b0f22 52%,#17203f 100%)}
+.eyebrow,.section-kicker,.section-kicker.light{color:#ff9a3d}
+.hero h1 em{background:linear-gradient(90deg,#ffc46b,#ff7a1a,#ff5f57);-webkit-background-clip:text;background-clip:text}
+.hero-motto{color:#ffb37a}.hero-copy,.portrait-caption{color:#c9d3ff}.portrait-caption b{color:#ff9a3d}
+.portrait-frame{border-color:rgba(255,154,61,.5);box-shadow:0 30px 75px -18px rgba(255,95,40,.6)}
+.button-primary{background:linear-gradient(90deg,#ff5f28,#ff9a3d);color:#1a0b02;box-shadow:0 14px 32px -8px rgba(255,122,26,.65)}
+.button-ghost{border-color:rgba(255,179,122,.55);background:rgba(255,122,26,.1)}
+.button-light{background:linear-gradient(90deg,#ffc46b,#ff9a3d);color:#1a0b02}
+.hero-stats{border-top-color:rgba(255,154,61,.35)}.hero-stats span{color:#b9c4f2}
+.live-ia{background:linear-gradient(135deg,rgba(36,64,184,.6),rgba(255,95,40,.42))}
+.live-web{background:linear-gradient(135deg,rgba(255,122,26,.55),rgba(255,95,87,.42))}
+.live-card{border-color:rgba(255,179,122,.45)}.live-card small{color:#ffe1c4}
+.section-heading h2,.lead-copy{color:#fff}.section-intro,.about-copy p{color:#c9d3ff}
+.section-alt{background:rgba(23,32,63,.42);border-block:1px solid var(--line)}
+.qualities article,.skill-card,.project-card,.certificate-card,.timeline-body{background:linear-gradient(160deg,rgba(23,32,63,.94),rgba(11,15,34,.96));border:1px solid rgba(201,211,255,.2);color:#edf0f8;box-shadow:0 18px 42px -20px rgba(0,0,0,.75)}
+.qualities h3,.skill-card h3,.project-body h3,.certificate-body h3,.timeline-body h3,.timeline-date{color:#fff}
+.qualities span,.project-meta,.certificate-status,.timeline-type{color:#ff9a3d}
+.qualities p,.certificate-body p,.timeline-body p{color:#b9c4f2}
+.skill-card.featured{background:linear-gradient(150deg,#2a1408,#17203f 68%);border:1px solid rgba(255,154,61,.45)}
+.skill-icon{background:rgba(255,122,26,.16);color:#ffb37a}
+.featured .skill-icon{background:rgba(255,154,61,.2);color:#ffc46b}
+.tag-list li,.tag-list span{background:rgba(201,211,255,.1);border-color:rgba(201,211,255,.22);color:#dbe2ff}
+.project-body>p{color:#c9d3ff}.project-points li{color:#edf0f8}.project-points li::before{color:#ff9a3d}
+.project-hero{border:2px solid rgba(255,154,61,.65)}
+.visual-telecom{background:radial-gradient(420px 260px at 80% 0%,rgba(255,95,40,.55),transparent),linear-gradient(150deg,#05060f,#17203f)}
+.visual-dashboard{background:linear-gradient(150deg,#17203f,#2440b8)}
+.visual-kaggle{background:linear-gradient(150deg,#17203f,#7a2d12)}
+.visual-gci{background:radial-gradient(420px 260px at 20% 0%,rgba(255,154,61,.5),transparent),linear-gradient(150deg,#05060f,#3a1408)}
+.visual-label{color:#ffe1c4}.visual-chip.alt{background:#ff9a3d;color:#1a0b02}
+.bars span{background:linear-gradient(180deg,#ffc46b,#ff5f28)}
+.text-link{color:#ff9a3d;border-bottom-color:rgba(255,154,61,.45)}.text-link:hover{color:#ffc46b;border-color:#ff9a3d}
+.certificate-arrow{background:linear-gradient(135deg,#ff5f28,#ff9a3d);color:#1a0b02}
+.timeline::before{background:linear-gradient(180deg,#ff7a1a,#ff5f57)}
+.timeline li::after{background:#0b0f22;border-color:#ff7a1a}
+.timeline-body a{color:#ff9a3d}
+.contact-panel{background:radial-gradient(760px 400px at 92% -18%,rgba(255,95,40,.55),transparent 62%),linear-gradient(150deg,#05060f,#17203f);border:1px solid rgba(255,154,61,.4);box-shadow:0 30px 70px -24px rgba(255,95,40,.65)}
+.contact-copy{color:#c9d3ff}
+.site-footer{background:rgba(5,6,15,.9);border-top:1px solid rgba(255,154,61,.28);color:#b9c4f2}
+.site-footer b{color:#fff}.site-footer a{color:#ff9a3d}
+.cosmos span{color:#ffb37a;text-shadow:0 0 18px rgba(255,122,26,.65)}
+.cosmos span:nth-child(1),.cosmos span:nth-child(22){color:#ff9a3d;filter:drop-shadow(0 0 26px rgba(255,122,26,.95))}
+.cosmos .hole{background:radial-gradient(circle,#000 0 34%,#ff7a1a 42%,rgba(255,95,87,.3) 58%,transparent 72%);filter:drop-shadow(0 0 24px rgba(255,95,40,.85))}
+@media (max-width:860px){.navigation{border-top-color:var(--line)}.navigation a:hover{background:rgba(255,122,26,.14)}}
