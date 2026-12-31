@@ -303,3 +303,11 @@ main,.site-footer{position:relative;z-index:2}
 .section,.hero{position:relative;z-index:2}
 .project-card,.certificate-card,.skill-card,.live-card,.timeline-body,.contact-panel{background-color:rgba(8,12,28,.92)}
 @media (max-width:760px){.cosmos{opacity:.35}#constellation{opacity:.4}}
+
+/* 2026-12-31 — filigrane nom plus visible, toujours derrière les textes */
+.watermark-name{z-index:0!important;pointer-events:none!important}
+.watermark-name span{color:rgba(255,179,122,.13)!important;text-shadow:0 0 26px rgba(255,122,26,.18)!important}
+.watermark-name span:nth-child(2){color:rgba(201,211,255,.11)!important}
+.watermark-name span:nth-child(3){color:rgba(255,95,87,.10)!important}
+.watermark-name span:nth-child(4){color:rgba(255,196,107,.12)!important}
+main,.site-footer,.section,.hero{position:relative;z-index:2}
